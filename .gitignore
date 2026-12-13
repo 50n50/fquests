@@ -1,29 +1,12 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
+# Rust build artifacts
+/target/
 
-# Discord API local cache
+# Local Discord detectable applications cache
 detectable_apps.json
+*.json.tmp
 
-# Executables & temporary binaries
-*.exe
-dummy_base.exe
-
-# Temporary source & compilation files
-temp_dummy_source.cs
-*.cs
-
-# PyInstaller / Build artifacts
-build/
-dist/
-*.spec
-
-# Virtual Environments
-venv/
-.venv/
-env/
-ENV/
+# Temporary / stray binaries
+*.pdb
 
 # IDE & Editor files
 .vscode/
@@ -31,7 +14,8 @@ ENV/
 *.swp
 *.swo
 
-# OS files
+# OS metadata
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+.DS_Store
